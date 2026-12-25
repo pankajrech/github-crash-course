@@ -8,7 +8,7 @@ public class CalculatorTests
     [Fact]
     public void Add_ReturnsSum()
     {
-        Assert.Equal(8, Calculator.Add(3, 4));
+        Assert.Equal(7, Calculator.Add(3, 4));
     }
 
     [Fact]
