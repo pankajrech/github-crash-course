@@ -5,5 +5,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Output GitHub context
-        run: echo "${{ toJson(github) }}"
+        env:
+          GITHUB_CONTEXT: ${{ toJSON(github) }}
+        run: write-output $env:GITHUB_CONTEXT
         
